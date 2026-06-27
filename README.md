@@ -1,6 +1,6 @@
 >**Note**: Please **fork** this Udacity repository so you have a **remote** repository in **your** GitHub account. Then you can clone the remote repository to your local machine. Later, as a part of the project, you will push your changes to the remote repository in your GitHub account.
 
-
+**This project help to analyze the stats and availablity for the bikeshare facility in and around US cities**
 # Project Title
 
 Describe what your project is about and what it does
